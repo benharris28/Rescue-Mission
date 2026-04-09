@@ -1,0 +1,103 @@
+============================================
+  OPERATION: RESCUE THE PITCH
+  Mission Briefing — Classified
+============================================
+
+Agent, welcome to Meridian Partners. Here's your situation.
+
+CLIENT: GreenLoop Technologies
+PITCH DATE: Tomorrow morning
+STATUS: Disaster
+
+Jake left us with a mess. Here's what needs to happen.
+Complete each step, then move on to the next.
+
+--------------------------------------------
+STEP 1: DONE — You just fetched this briefing.
+
+That's your first skill: pulling information from the
+web using Claude.
+
+--------------------------------------------
+STEP 2: Fix the filename disaster.
+
+Jake couldn't spell. There's a file in the project
+called "clinet-breif.md" — it should be "client-brief.md".
+
+Ask Claude to rename it.
+
+--------------------------------------------
+STEP 3: Fix the errors in the brief.
+
+The client brief has mistakes everywhere:
+
+  - "GreenLoup" should be "GreenLoop" (every occurrence)
+  - The founding year says 2019, should be 2021
+  - The CEO is listed as "Sarah Chen" — her real name
+    is "Sarah Chang"
+
+Ask Claude to find and fix ALL of these errors in
+client-brief.md.
+
+--------------------------------------------
+STEP 4: Write the missing competitive analysis.
+
+Jake never wrote it. You need one before the pitch.
+
+Ask Claude to fetch the market data:
+https://raw.githubusercontent.com/benharris28/Rescue-Mission/main/market-data.txt
+
+Then ask Claude to create a new file called
+"competitive-analysis.md" in this project folder
+using that data.
+
+It should include:
+  - A summary of GreenLoop's market position
+  - The 3 key competitors with strengths/weaknesses
+  - GreenLoop's competitive advantage
+
+Make sure it's saved as a .md file right here in the
+project folder alongside the other files.
+
+--------------------------------------------
+STEP 5: Clean up the junk and save Jake's insight.
+
+Delete these — they're useless old drafts:
+  - old-draft-v1.md
+  - old-draft-v2-FINAL-v3.md
+
+BUT WAIT — before you delete random-thoughts-jake.md,
+read it first. Jake buried ONE actually useful insight
+in there.
+
+Ask Claude to:
+1. Find the useful insight in Jake's notes
+2. Add it to pitch-deck-outline.md (Slide 10: Why Now)
+3. Then delete random-thoughts-jake.md
+
+--------------------------------------------
+STEP 6: Verify your work.
+
+You're almost done. Now let's make sure the folder is
+actually pitch-ready.
+
+Copy and paste this into Claude:
+
+  Review this project folder and check if it's ready
+  for the GreenLoop pitch. Specifically check:
+  1. Is the client brief filename correct?
+  2. Does the client brief say "GreenLoop" (not
+     "GreenLoup"), founded 2021, CEO Sarah Chang?
+  3. Does competitive-analysis.md exist with competitor
+     data?
+  4. Are old-draft-v1.md and old-draft-v2-FINAL-v3.md
+     deleted?
+  5. Is random-thoughts-jake.md deleted?
+  6. Does pitch-deck-outline.md Slide 10 have the
+     "why now" insight about cost parity?
+  Give me a PASS or FAIL for each item.
+
+If you get all 6 PASS — tell Ben "pitch ready" and
+show him your screen. First 3 agents to pass win.
+
+============================================
